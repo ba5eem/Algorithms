@@ -1,40 +1,54 @@
-## Algorithms
-Code Examples for Algorithms
+# JavaScript Algorithms
+
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Algorithms](https://img.shields.io/badge/Solutions-35%2B-2EA44F)](#index)
+
+A curated reference of **35+ JavaScript algorithm solutions** covering strings, arrays, bit manipulation, math, and geolocation—featuring both iterative and functional (`map`, `filter`, `reduce`) approaches.
 
 ## Index
-<b>[Reverse A String](https://github.com/ba5eem/Algorithms#reverse-a-string---easy) </b> |
-<b>[Factorialize a Number](https://github.com/ba5eem/Algorithms#factorialize-a-number---easy) </b> |
-<b>[Check for Palindromes](https://github.com/ba5eem/Algorithms#check-for-palindromes---easy) </b> |
-<b>[Find the Longest Word in a String](https://github.com/ba5eem/Algorithms#find-the-longest-word-in-a-string---easy) </b> |
-<b>[Hamming Distance](https://github.com/ba5eem/Algorithms#hamming-distance---easy) </b> |
-<b>[Hamming Weight](https://github.com/ba5eem/Algorithms#hamming-weight-with-map) </b> |
-<b>[Reverse Bits](https://github.com/ba5eem/Algorithms#reverse-bits---with-map) </b> |
-<b>[Rotate String](https://github.com/ba5eem/Algorithms#rotate-string---easy) </b> |
-<b>[Self Dividing Number](https://github.com/ba5eem/Algorithms#array-partition-1---medium) </b> |
-<b>[Array Partition 1](https://github.com/ba5eem/Algorithms#array-partition-1---medium) </b> |
-<b>[Reverse Words in a String](https://github.com/ba5eem/Algorithms#reverse-words-in-a-string-with-reduce) </b> |
-<b>[FizzBuzz](https://github.com/ba5eem/Algorithms#fizzbuzz-attempt-with-map-filter--ternary) </b> |
-<b>[Smallest Divisible Number](https://github.com/ba5eem/Algorithms#smallest-divisible-number---easy) </b> |
-<b>[Find the Single Number](https://github.com/ba5eem/Algorithms#find-the-single-number---easy) </b> |
-<b>[Largest Number At Least Twice of Others](https://github.com/ba5eem/Algorithms#largest-number-at-least-twice-of-others---easy) </b> |
-<b>[Find the lat/lng coords 100m from current location](https://github.com/ba5eem/Algorithms#find-the-latlng-coords-100m-from-current-location) </b> |
-<b>[Convert Compass number to Compass String](https://github.com/ba5eem/Algorithms#convert-compass-number-to-compass-string) </b> |
-<b>[Check Ascending Order](https://github.com/ba5eem/Algorithms#check-ascending-order) </b> |
-<b>[Cookie Problem](https://github.com/ba5eem/Algorithms#cookie-problem) </b> |
-<b>[Count By Multiples](https://github.com/ba5eem/Algorithms#count-by-multiples) </b> |
-<b>[Descending Order](https://github.com/ba5eem/Algorithms#descending-order) </b> |
-<b>[Double String Characters](https://github.com/ba5eem/Algorithms#double-string-characters) </b> |
-<b>[Find the Longest Word](https://github.com/ba5eem/Algorithms#find-the-longest-word) </b> |
-<b>[Find the Stray Value](https://github.com/ba5eem/Algorithms#find-the-stray-value) </b> |
-<b>[Find the Unique Number](https://github.com/ba5eem/Algorithms#find-the-unique-number) </b> |
-<b>[How Many Litres](https://github.com/ba5eem/Algorithms#how-many-litres) </b> |
-<b>[Move the Zeros](https://github.com/ba5eem/Algorithms#move-the-zeros) </b> |
-<b>[Needle in the Haystack](https://github.com/ba5eem/Algorithms#needle-in-the-haystack) </b> |
-<b>[Swap Letter Case](https://github.com/ba5eem/Algorithms#swap-letter-case) </b> |
-<b>[Vowel Count](https://github.com/ba5eem/Algorithms#vowel-count) </b> |
-<b>[Find Middle Value](https://github.com/ba5eem/Algorithms#find-middle-value) </b> |
-<b>[Return Prime Numbers from Array](https://github.com/ba5eem/Algorithms#return-prime-numbers-from-array) </b> |
-<b>[Return Duplicates from Array](https://github.com/ba5eem/Algorithms#return-duplicates-from-array) </b> |
+
+### Strings & Text
+- [Reverse a String](#reverse-a-string---easy)
+- [Check for Palindromes](#check-for-palindromes---easy)
+- [Find the Longest Word in a String](#find-the-longest-word-in-a-string---easy) / [with Map](#find-and-return-longest-word-with-map) / [Short Version](#find-the-longest-word)
+- [Rotate String](#rotate-string---easy)
+- [Reverse Words in a String](#reverse-words-in-a-string---easy) / [with Map](#reverse-words-in-a-string-with-map) / [with Reduce](#reverse-words-in-a-string-with-reduce)
+- [Double String Characters](#double-string-characters)
+- [Swap Letter Case](#swap-letter-case)
+- [Vowel Count](#vowel-count)
+
+### Arrays & Searching
+- [Array Partition 1](#array-partition-1---medium)
+- [Find the Single Number](#find-the-single-number---easy) / [with Reduce](#find-the-single-number-with-reduce---easy)
+- [Largest Number At Least Twice of Others](#largest-number-at-least-twice-of-others---easy)
+- [Check Ascending Order](#check-ascending-order)
+- [Descending Order](#descending-order)
+- [Find the Stray Value](#find-the-stray-value)
+- [Find the Unique Number](#find-the-unique-number)
+- [Find Middle Value](#find-middle-value)
+- [Move the Zeros](#move-the-zeros)
+- [Needle in the Haystack](#needle-in-the-haystack)
+- [Return Prime Numbers from Array](#return-prime-numbers-from-array)
+- [Return Duplicates from Array](#return-duplicates-from-array)
+
+### Math, Logic & Bit Manipulation
+- [Factorialize a Number](#factorialize-a-number---easy)
+- [FizzBuzz](#fizzbuzz---easy) / [with Map, Filter & Ternary](#fizzbuzz-attempt-with-map-filter--ternary)
+- [Hamming Distance](#hamming-distance---easy)
+- [Hamming Weight](#hamming-weight---easy) / [with Map](#hamming-weight-with-map)
+- [Reverse Bits](#reverse-bits---easy) / [with Map](#reverse-bits---with-map)
+- [Self Dividing Number](#self-dividing-number---medium)
+- [Smallest Divisible Number](#smallest-divisible-number---easy)
+- [Cookie Problem](#cookie-problem)
+- [Count By Multiples](#count-by-multiples)
+- [How Many Litres](#how-many-litres)
+- [Half Life](#half-life)
+
+### Geolocation & Utilities
+- [Find the lat/lng coords 100m from current location](#find-the-latlng-coords-100m-from-current-location)
+- [Convert Compass number to Compass String](#convert-compass-number-to-compass-string)
+
+---
 
 ## Reverse a String - (easy):
 
@@ -274,7 +288,7 @@ const arrayPairSum = (nums) => {
 console.log(arrayPairSum([1,2,3,4]))
 ```
 
-## everse Words in a StringR - (easy):
+## Reverse Words in a String - (easy):
 ```js
 const reverseWords = (str) => {
     let reversedWordArr = [];
